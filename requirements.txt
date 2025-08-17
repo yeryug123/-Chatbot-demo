@@ -1,0 +1,2 @@
+langchin-core >= 0.3.74
+langchain-ollama >=0.3.3
